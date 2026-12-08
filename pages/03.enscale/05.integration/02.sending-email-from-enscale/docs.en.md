@@ -17,9 +17,10 @@ metadata:
     'og:image:width': 1200
     'og:image:height': 630
     'og:author': Layershift
-    'article:published_time': '2024-03-04T08:56:28+00:00'
-    'article:modified_time': '2024-04-26T14:28:28+00:00'
+    'article:published_time': '2026-12-08T16:47:30+00:00'
+    'article:modified_time': '2026-12-08T16:47:30+00:00'
     'article:author': Layershift
+media_order: 'Sending email from Enscale-1.png,Sending email from Enscale-2.png,Sending email from Enscale-3.png,Sending email from Enscale - Create VPS node with public IPv4.png'
 ---
 
 As its main focus is hosting complex websites and applications, Enscale doesn’t include email functionality, but don’t worry there are several options available to you:
@@ -50,7 +51,7 @@ We recommend for higher deliverability that you enable a public IP on your web s
 ### To add a public IP follow these simple instructions:
 
 * Login to the [Enscale dashboard](https://app.enscale.cloud/)
-* Open the Topology wizard
+* Change Environment Topology
 
 ![Sending%20email%20from%20Enscale-1](Sending%20email%20from%20Enscale-1.png "Sending%20email%20from%20Enscale-1")
 
@@ -60,10 +61,10 @@ We recommend for higher deliverability that you enable a public IP on your web s
 
 ## Option 3: Install your own mailserver on an Elastic VPS
 
-You also have the option to install your own mail server on a VPS and configure it any way you wish. The VPS feature on Enscale is called Elastic VPS and provides a plain unmanaged CentOS 7.2 or Ubuntu 16.04 server, with full root access. You are responsible for installing and maintaining any software you require on this node.
+You also have the option to install your own mail server on a VPS and configure it any way you wish. The VPS feature on Enscale is called Elastic VPS and provides a plain unmanaged AlmaLinux, Debian or Ubuntu server, with full root access. You are responsible for installing and maintaining any software you require on this node.
 
 !!! The Elastic VPS node type is not available for trial accounts.
 
 Add an Elastic VPS node to your environment by editing the environment topology (as shown below).
 
-![Sending%20email%20from%20Enscale-3](Sending%20email%20from%20Enscale-3.png "Sending%20email%20from%20Enscale-3")
+![Sending%20email%20from%20Enscale%20-%20Create%20VPS%20node%20with%20public%20IPv4](Sending%20email%20from%20Enscale%20-%20Create%20VPS%20node%20with%20public%20IPv4.png "Sending%20email%20from%20Enscale%20-%20Create%20VPS%20node%20with%20public%20IPv4")
