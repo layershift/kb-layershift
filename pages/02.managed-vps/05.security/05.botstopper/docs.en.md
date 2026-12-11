@@ -19,14 +19,14 @@ metadata:
     'og:image:width': 1200
     'og:image:height': 630
     'og:author': Layershift
-    'article:published_time': '2026-12-11T16:23:42+00:00'
-    'article:modified_time': '2026-12-11T16:23:42+00:00'
+    'article:published_time': '2026-12-11T16:24:26+00:00'
+    'article:modified_time': '2026-12-11T16:24:26+00:00'
     'article:author': Layershift
     keywords: 'BotStopper, web AI firewall, block AI bots, scraper bot protection, AI bot blocking, bot challenge, Block AI rules, always on mode, CPU load trigger, custom rules, User-Agent blocking, GPTBot, ClaudeBot, Layershift KB'
 media_order: 'BotStopper default challenge page.png,BotStopper default deny page.png'
 ---
 
-[Bot traffic](../../../troubleshooting/bots-and-crawlers) comes in forms: some helpful, some not.
+[Bot traffic](../../../troubleshooting/bots-and-crawlers) comes in different forms: some helpful, some not.
 
 The rise of LLM related bots in particular has had a profound impact on dynamically generated websites running on modestly resourced servers. Unlike search engine spiders, these bots often seek to disguise their identity, may crawl your website from many different source IP addresses at once, and have a cumulatively very high request rate when compared to your normal human visitor traffic volumes.
 
