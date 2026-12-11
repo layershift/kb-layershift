@@ -19,20 +19,20 @@ metadata:
     'og:image:width': 1200
     'og:image:height': 630
     'og:author': Layershift
-    'article:published_time': '2026-12-11T16:23:42+00:00'
-    'article:modified_time': '2026-12-11T16:23:42+00:00'
+    'article:published_time': '2026-12-11T16:44:24+00:00'
+    'article:modified_time': '2026-12-11T16:44:24+00:00'
     'article:author': Layershift
     keywords: 'BotStopper, web AI firewall, block AI bots, scraper bot protection, AI bot blocking, bot challenge, Block AI rules, always on mode, CPU load trigger, custom rules, User-Agent blocking, GPTBot, ClaudeBot, Layershift KB'
 media_order: 'BotStopper default challenge page.png,BotStopper default deny page.png'
 ---
 
-[Bot traffic](../../../troubleshooting/bots-and-crawlers) comes in forms: some helpful, some not.
+[Bot traffic](../../../troubleshooting/bots-and-crawlers) comes in different forms: some helpful, some not.
 
 The rise of LLM related bots in particular has had a profound impact on dynamically generated websites running on modestly resourced servers. Unlike search engine spiders, these bots often seek to disguise their identity, may crawl your website from many different source IP addresses at once, and have a cumulatively very high request rate when compared to your normal human visitor traffic volumes.
 
-Consequently, this behaviour can cause server outages and performance issues. Many site owners prefer to block a subset of unwanted traffic from their websites rather than incur the related costs involved in dramatically increase server hardware specifications and/or re-writing a dynamically generated site to a static one.
+Consequently, this behaviour can cause server outages and performance issues. Many site owners prefer to block a subset of unwanted traffic from their websites rather than incur the related costs involved in dramatically increased server hardware specifications and/or re-writing a dynamically generated site to a static one.
 
-BotStopper is a Web AI Firewall that allows sites owners to decide which traffic to grant access to their websites, and which to block.
+BotStopper is a Web AI Firewall that allows site owners to decide which traffic to grant access to their websites, and which to block.
 
 ## How it works
 Since most unwanted traffic tries to disguise itself to look like a normal human visitor (e.g. using headless browsers, faked user agents, residential IP addresses, and other techniques), traffic which cannot be positively identified as "good" in some way (e.g. search engine spiders use known IP addresses combined with known user agents) has to be "screened".
